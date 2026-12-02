@@ -9,6 +9,14 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
         <style>
+            .entry-message.text-warning-emphasis,
+            .entry-message.text-danger {
+                border-left: 3px solid var(--bs-warning);
+                padding-left: .4rem;
+            }
+            .entry-message.text-danger {
+                border-left-color: var(--bs-danger);
+            }
             .entry-message {
                 white-space: pre-wrap;
                 font-size: 80%;
@@ -64,7 +72,7 @@
     <body>
         <div class="container">
             <h1 class="title">Building blocks validation report</h1>
-            <small class="datetime">Generated at 2026-11-05T15:21:23.809833+00:00</small>
+            <small class="datetime">Generated at 2026-12-02T08:36:59.375028+00:00</small>
                 <p class="summary fw-semibold text-danger">
                     Number of passing building blocks: 16 / 17 (94.12%)
                 </p>
@@ -117,15 +125,20 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/localoutlier.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                     </div>
@@ -179,9 +192,11 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/localoutlier.json from examples</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                     </div>
@@ -235,9 +250,11 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/localoutlier-trace.json from examples</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                     </div>
@@ -291,9 +308,11 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/ldv.ttl from examples</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl kept as provided</div>
                                                     </div>
                                                 </div>
                                             </div>
@@ -344,6 +363,7 @@
                                                     <div class="validation-text-inner">
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Using ../../opentelemetry/trace/examples/localoutlier-trace.json from examples</div>
                                                     </div>
@@ -397,107 +417,108 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/metadata.ttl from examples</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl kept as provided</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://geonovum-labs.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
- - https://ogcincubator.github.io/activity-type-register/build/annotated/register/activity-types/ontology.ttl
- - https://www.w3.org/ns/prov-o</div>
+ - https://www.w3.org/ns/prov-o
+ - https://ogcincubator.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
+ - https://ogcincubator.github.io/activity-type-register/build/annotated/register/profiles/activity-types/ontology.ttl
+ - https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/catalog.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl:
  - Shape acttype:ActivityTypeItemClassShape: &lt;https://w3id.org/ogc/rim/activity-type/activityTypeItemClass&gt;
  - Shape acttype:ActivityTypeShape: *none*
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
- - Shape rim:RegisterItemShape: *none*
- - Shape rim:RegisterSpecificationShape: *none*
- - Shape rim:ConceptShape: *none*
- - Shape rim:RegisterShape: *none*
- - Shape rim:RegisterActionShape: *none*
- - Shape rim:CommitmentShape: *none*
- - Shape rim:ConceptVersionShape: *none*
- - Shape rim:TextShape: *none*
- - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
  - Shape rim:RegisterItemClassShape: *none*
+ - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape rim:RegisterItemShape: *none*
+ - Shape rim:ConceptVersionShape: *none*
+ - Shape rim:RegisterShape: *none*
+ - Shape rim:ConceptShape: *none*
+ - Shape rim:RegisterSpecificationShape: *none*
+ - Shape rim:RegisterActionShape: *none*
  - Shape rim:TextShape/sh:or/rdf:first: *none*
+ - Shape rim:CommitmentShape: *none*
+ - Shape rim:TextShape: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -525,115 +546,119 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/metadata.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_2_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_2_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://geonovum-labs.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
- - https://ogcincubator.github.io/activity-type-register/build/annotated/register/activity-types/ontology.ttl
- - https://www.w3.org/ns/prov-o</div>
+ - https://www.w3.org/ns/prov-o
+ - https://ogcincubator.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
+ - https://ogcincubator.github.io/activity-type-register/build/annotated/register/profiles/activity-types/ontology.ttl
+ - https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/catalog.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl:
  - Shape acttype:ActivityTypeItemClassShape: acttype:activityTypeItemClass
  - Shape acttype:ActivityTypeShape: &lt;https://processes.staging.roofer-online.nl/ogcapi/processes/roofer:convert_format:v1&gt;
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
- - Shape rim:RegisterItemShape: *none*
- - Shape rim:RegisterSpecificationShape: *none*
- - Shape rim:ConceptShape: *none*
- - Shape rim:RegisterShape: *none*
- - Shape rim:RegisterActionShape: *none*
- - Shape rim:CommitmentShape: *none*
- - Shape rim:ConceptVersionShape: *none*
- - Shape rim:TextShape: *none*
- - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
  - Shape rim:RegisterItemClassShape: *none*
+ - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape rim:RegisterItemShape: *none*
+ - Shape rim:ConceptVersionShape: *none*
+ - Shape rim:RegisterShape: *none*
+ - Shape rim:ConceptShape: *none*
+ - Shape rim:RegisterSpecificationShape: *none*
+ - Shape rim:RegisterActionShape: *none*
  - Shape rim:TextShape/sh:or/rdf:first: *none*
+ - Shape rim:CommitmentShape: *none*
+ - Shape rim:TextShape: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -686,107 +711,108 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/metadata.ttl from examples</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl kept as provided</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://geonovum-labs.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
- - https://ogcincubator.github.io/activity-type-register/build/annotated/register/activity-types/ontology.ttl
- - https://www.w3.org/ns/prov-o</div>
+ - https://www.w3.org/ns/prov-o
+ - https://ogcincubator.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
+ - https://ogcincubator.github.io/activity-type-register/build/annotated/register/profiles/activity-types/ontology.ttl
+ - https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/catalog.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl:
  - Shape acttype:ActivityTypeItemClassShape: &lt;https://w3id.org/ogc/rim/activity-type/activityTypeItemClass&gt;
  - Shape acttype:ActivityTypeShape: *none*
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
- - Shape rim:RegisterItemShape: *none*
- - Shape rim:RegisterSpecificationShape: *none*
- - Shape rim:ConceptShape: *none*
- - Shape rim:RegisterShape: *none*
- - Shape rim:RegisterActionShape: *none*
- - Shape rim:CommitmentShape: *none*
- - Shape rim:ConceptVersionShape: *none*
- - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape rim:TextShape: *none*
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
  - Shape rim:RegisterItemClassShape: *none*
+ - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape rim:RegisterItemShape: *none*
+ - Shape rim:ConceptVersionShape: *none*
+ - Shape rim:RegisterShape: *none*
+ - Shape rim:ConceptShape: *none*
+ - Shape rim:RegisterSpecificationShape: *none*
+ - Shape rim:RegisterActionShape: *none*
  - Shape rim:TextShape/sh:or/rdf:first: *none*
+ - Shape rim:CommitmentShape: *none*
+ - Shape rim:TextShape: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -814,115 +840,119 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/metadata.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_2_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_2_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://geonovum-labs.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
- - https://ogcincubator.github.io/activity-type-register/build/annotated/register/activity-types/ontology.ttl
- - https://www.w3.org/ns/prov-o</div>
+ - https://www.w3.org/ns/prov-o
+ - https://ogcincubator.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
+ - https://ogcincubator.github.io/activity-type-register/build/annotated/register/profiles/activity-types/ontology.ttl
+ - https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/catalog.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl:
  - Shape acttype:ActivityTypeItemClassShape: acttype:activityTypeItemClass
  - Shape acttype:ActivityTypeShape: &lt;https://processes.staging.roofer-online.nl/ogcapi/processes/roofer:reconstruct_buildings:v1&gt;
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
- - Shape rim:RegisterItemShape: *none*
- - Shape rim:RegisterSpecificationShape: *none*
- - Shape rim:ConceptShape: *none*
- - Shape rim:RegisterShape: *none*
- - Shape rim:RegisterActionShape: *none*
- - Shape rim:CommitmentShape: *none*
- - Shape rim:ConceptVersionShape: *none*
- - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape rim:TextShape: *none*
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
  - Shape rim:RegisterItemClassShape: *none*
+ - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape rim:RegisterItemShape: *none*
+ - Shape rim:ConceptVersionShape: *none*
+ - Shape rim:RegisterShape: *none*
+ - Shape rim:ConceptShape: *none*
+ - Shape rim:RegisterSpecificationShape: *none*
+ - Shape rim:RegisterActionShape: *none*
  - Shape rim:TextShape/sh:or/rdf:first: *none*
+ - Shape rim:CommitmentShape: *none*
+ - Shape rim:TextShape: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -975,107 +1005,108 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/metadata.ttl from examples</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl kept as provided</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://geonovum-labs.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
- - https://ogcincubator.github.io/activity-type-register/build/annotated/register/activity-types/ontology.ttl
- - https://www.w3.org/ns/prov-o</div>
+ - https://www.w3.org/ns/prov-o
+ - https://ogcincubator.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
+ - https://ogcincubator.github.io/activity-type-register/build/annotated/register/profiles/activity-types/ontology.ttl
+ - https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/catalog.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl:
  - Shape acttype:ActivityTypeItemClassShape: &lt;https://w3id.org/ogc/rim/activity-type/activityTypeItemClass&gt;
  - Shape acttype:ActivityTypeShape: *none*
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
- - Shape rim:RegisterItemShape: *none*
- - Shape rim:RegisterSpecificationShape: *none*
- - Shape rim:ConceptShape: *none*
- - Shape rim:RegisterShape: *none*
- - Shape rim:RegisterActionShape: *none*
- - Shape rim:CommitmentShape: *none*
- - Shape rim:ConceptVersionShape: *none*
- - Shape rim:TextShape/sh:or/rdf:first: *none*
- - Shape rim:TextShape: *none*
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
  - Shape rim:RegisterItemClassShape: *none*
  - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape rim:RegisterItemShape: *none*
+ - Shape rim:ConceptVersionShape: *none*
+ - Shape rim:RegisterShape: *none*
+ - Shape rim:ConceptShape: *none*
+ - Shape rim:RegisterSpecificationShape: *none*
+ - Shape rim:RegisterActionShape: *none*
+ - Shape rim:TextShape/sh:or/rdf:first: *none*
+ - Shape rim:CommitmentShape: *none*
+ - Shape rim:TextShape: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -1103,115 +1134,119 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/metadata.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_2_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_2_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://geonovum-labs.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
- - https://ogcincubator.github.io/activity-type-register/build/annotated/register/activity-types/ontology.ttl
- - https://www.w3.org/ns/prov-o</div>
+ - https://www.w3.org/ns/prov-o
+ - https://ogcincubator.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
+ - https://ogcincubator.github.io/activity-type-register/build/annotated/register/profiles/activity-types/ontology.ttl
+ - https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/catalog.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl:
  - Shape acttype:ActivityTypeItemClassShape: acttype:activityTypeItemClass
  - Shape acttype:ActivityTypeShape: &lt;https://processes.staging.roofer-online.nl/ogcapi/processes/roofer:validate_point_cloud:v1&gt;
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
- - Shape rim:RegisterItemShape: *none*
- - Shape rim:RegisterSpecificationShape: *none*
- - Shape rim:ConceptShape: *none*
- - Shape rim:RegisterShape: *none*
- - Shape rim:RegisterActionShape: *none*
- - Shape rim:CommitmentShape: *none*
- - Shape rim:ConceptVersionShape: *none*
- - Shape rim:TextShape/sh:or/rdf:first: *none*
- - Shape rim:TextShape: *none*
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
  - Shape rim:RegisterItemClassShape: *none*
  - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape rim:RegisterItemShape: *none*
+ - Shape rim:ConceptVersionShape: *none*
+ - Shape rim:RegisterShape: *none*
+ - Shape rim:ConceptShape: *none*
+ - Shape rim:RegisterSpecificationShape: *none*
+ - Shape rim:RegisterActionShape: *none*
+ - Shape rim:TextShape/sh:or/rdf:first: *none*
+ - Shape rim:CommitmentShape: *none*
+ - Shape rim:TextShape: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -1264,15 +1299,20 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/localoutlier.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                     </div>
@@ -1326,15 +1366,20 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/localoutlier.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                     </div>
@@ -1388,15 +1433,20 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/localoutlier.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                     </div>
@@ -1450,15 +1500,20 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/localoutlier.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                     </div>
@@ -1512,15 +1567,20 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/localoutlier.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                     </div>
@@ -1574,134 +1634,137 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/subsidence.json from examples</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                                     <div class="font-monospace subsection-title mt-2">SHACL</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
  - https://www.w3.org/ns/prov-o
- - https://ogcincubator.github.io/activity-type-register/build/annotated/register/geoprocessing-activity-types/ontology.ttl
- - https://geonovum-labs.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
  - https://defs.opengis.net/prez-backend/object?uri=http://www.opengis.net/ont/geosparql&amp;_mediatype=text/turtle
- - https://ogcincubator.github.io/activity-type-register/build/annotated/register/activity-types/ontology.ttl</div>
+ - https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/catalog.ttl
+ - https://ogcincubator.github.io/registered-item-model/build/annotated/rim/core-ontology/ontology.ttl
+ - https://ogcincubator.github.io/activity-type-register/build/annotated/register/profiles/activity-types/ontology.ttl
+ - https://ogcincubator.github.io/activity-type-register/build/annotated/register/profiles/geoprocessing-activity-types/ontology.ttl</div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/geoprocessing-activity-types/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/geoprocessing-activity-types/shapes.shacl:
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/profiles/geoprocessing-activity-types/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/profiles/geoprocessing-activity-types/shapes.shacl:
  - Shape geoproc:SpatialDataTypeShape: *none*
- - Shape geoproc:GeoprocessingActivityTypeShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape geoproc:SpatialDataTypeShape/sh:property/sh:qualifiedValueShape: *none*
- - Shape geoproc:GeoprocessingActivityTypeShape: *none*
- - Shape geoproc:GeoprocessingActivityTypesShape/sh:property/sh:node: *none*
- - Shape _:n971eb8569c48482abfeda8c4026a28aeb21: *none*
- - Shape _:n971eb8569c48482abfeda8c4026a28aeb20: *none*
- - Shape geoproc:GeoprocessingActivityTypesShape: &lt;https://w3id.org/ogc/rim/geoprocessing/GeoprocessingActivityType&gt;
  - Shape geoproc:GeoprocessingActivityTypeShape/sh:or/rdf:first: *none*
+ - Shape geoproc:GeoprocessingActivityTypeShape: *none*
+ - Shape _:n590b836ba0864dcda4f67b2f2f8e450cb20: *none*
+ - Shape geoproc:GeoprocessingActivityTypesShape/sh:property/sh:node: *none*
+ - Shape geoproc:SpatialDataTypeShape/sh:property/sh:qualifiedValueShape: *none*
+ - Shape _:n590b836ba0864dcda4f67b2f2f8e450cb21: *none*
+ - Shape geoproc:GeoprocessingActivityTypeShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape geoproc:GeoprocessingActivityTypesShape: &lt;https://w3id.org/ogc/rim/geoprocessing/GeoprocessingActivityType&gt;
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl:
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl:
  - Shape acttype:ActivityTypeItemClassShape: acttype:activityTypeItemClass
  - Shape acttype:ActivityTypeShape: &lt;https://registry.playground.planspace.nl/processes/subsidence_subsidence&gt;
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
  - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
+ - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
 </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
-  Validation Report
-  Conforms: True
-  </div>
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
- - Shape rim:RegisterItemShape: *none*
- - Shape rim:RegisterSpecificationShape: *none*
- - Shape rim:ConceptShape: *none*
- - Shape rim:RegisterShape: *none*
- - Shape rim:RegisterActionShape: *none*
- - Shape rim:CommitmentShape: *none*
- - Shape rim:ConceptVersionShape: *none*
- - Shape rim:TextShape/sh:or/rdf:first: *none*
- - Shape rim:TextShape: *none*
- - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
+                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl: no results</div>
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl:
  - Shape rim:RegisterItemClassShape: *none*
+ - Shape rim:TextShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape rim:RegisterItemShape: *none*
+ - Shape rim:ConceptVersionShape: *none*
+ - Shape rim:RegisterShape: *none*
+ - Shape rim:ConceptShape: *none*
+ - Shape rim:RegisterSpecificationShape: *none*
+ - Shape rim:RegisterActionShape: *none*
+ - Shape rim:TextShape/sh:or/rdf:first: *none*
+ - Shape rim:CommitmentShape: *none*
+ - Shape rim:TextShape: *none*
 </div>
                                                     </div>
                                                 </div>
@@ -1754,6 +1817,7 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/process-description.json from examples</div>
                                                     </div>
                                                 </div>
@@ -1781,6 +1845,7 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/execution-request.json from examples</div>
                                                     </div>
                                                 </div>
@@ -1807,6 +1872,7 @@
                                                     <div class="validation-text-inner">
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Using examples/execution-response.json from examples</div>
                                                     </div>
@@ -1860,6 +1926,7 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using examples/localoutlier-trace.json from examples</div>
                                                     </div>
                                                 </div>
@@ -1912,15 +1979,43 @@
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
+                                                                    
                                                                     <div class="font-monospace entry-message section-files ">Using ../localoutlier-ipt/examples/localoutlier-trace.json from examples</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
+                                                                    
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema text-danger">ValidationError: &#x27;usedEntityType&#x27; is a required property
 
 Failed validating &#x27;required&#x27; in schema:
     {&#x27;$schema&#x27;: &#x27;https://json-schema.org/draft/2020-12/schema&#x27;,
-     &#x27;properties&#x27;: {&#x27;associatedAgentType&#x27;: {&#x27;description&#x27;: &#x27;A type of &#x27;
+     &#x27;type&#x27;: &#x27;object&#x27;,
+     &#x27;required&#x27;: [&#x27;usedEntityType&#x27;, &#x27;generatedEntityType&#x27;],
+     &#x27;properties&#x27;: {&#x27;usedEntityType&#x27;: {&#x27;type&#x27;: &#x27;string&#x27;,
+                                       &#x27;format&#x27;: &#x27;uri&#x27;,
+                                       &#x27;description&#x27;: &#x27;A type of &#x27;
+                                                      &#x27;prov:Entity that &#x27;
+                                                      &#x27;activities of this &#x27;
+                                                      &#x27;type use &#x27;
+                                                      &#x27;(prov:used) — for &#x27;
+                                                      &#x27;example a type of &#x27;
+                                                      &#x27;input dataset.&#x27;},
+                    &#x27;generatedEntityType&#x27;: {&#x27;type&#x27;: &#x27;string&#x27;,
+                                            &#x27;format&#x27;: &#x27;uri&#x27;,
+                                            &#x27;description&#x27;: &#x27;A type of &#x27;
+                                                           &#x27;prov:Entity &#x27;
+                                                           &#x27;that &#x27;
+                                                           &#x27;activities of &#x27;
+                                                           &#x27;this type &#x27;
+                                                           &#x27;generate &#x27;
+                                                           &#x27;(prov:generated) &#x27;
+                                                           &#x27;— for example &#x27;
+                                                           &#x27;a type of &#x27;
+                                                           &#x27;output &#x27;
+                                                           &#x27;product.&#x27;},
+                    &#x27;associatedAgentType&#x27;: {&#x27;type&#x27;: &#x27;string&#x27;,
+                                            &#x27;format&#x27;: &#x27;uri&#x27;,
+                                            &#x27;description&#x27;: &#x27;A type of &#x27;
                                                            &#x27;prov:Agent &#x27;
                                                            &#x27;(for example &#x27;
                                                            &#x27;prov:Person, &#x27;
@@ -1932,23 +2027,10 @@ Failed validating &#x27;required&#x27; in schema:
                                                            &#x27;this type are &#x27;
                                                            &#x27;associated &#x27;
                                                            &#x27;with &#x27;
-                                                           &#x27;(prov:wasAssociatedWith).&#x27;,
-                                            &#x27;format&#x27;: &#x27;uri&#x27;,
-                                            &#x27;type&#x27;: &#x27;string&#x27;},
-                    &#x27;generatedEntityType&#x27;: {&#x27;description&#x27;: &#x27;A type of &#x27;
-                                                           &#x27;prov:Entity &#x27;
-                                                           &#x27;that &#x27;
-                                                           &#x27;activities of &#x27;
-                                                           &#x27;this type &#x27;
-                                                           &#x27;generate &#x27;
-                                                           &#x27;(prov:generated) &#x27;
-                                                           &#x27;— for example &#x27;
-                                                           &#x27;a type of &#x27;
-                                                           &#x27;output &#x27;
-                                                           &#x27;product.&#x27;,
-                                            &#x27;format&#x27;: &#x27;uri&#x27;,
-                                            &#x27;type&#x27;: &#x27;string&#x27;},
-                    &#x27;informedByActivityType&#x27;: {&#x27;description&#x27;: &#x27;A type of &#x27;
+                                                           &#x27;(prov:wasAssociatedWith).&#x27;},
+                    &#x27;informedByActivityType&#x27;: {&#x27;type&#x27;: &#x27;string&#x27;,
+                                               &#x27;format&#x27;: &#x27;uri&#x27;,
+                                               &#x27;description&#x27;: &#x27;A type of &#x27;
                                                               &#x27;acttype:ActivityType &#x27;
                                                               &#x27;whose &#x27;
                                                               &#x27;instances &#x27;
@@ -1963,31 +2045,27 @@ Failed validating &#x27;required&#x27; in schema:
                                                               &#x27;upstream &#x27;
                                                               &#x27;preparation &#x27;
                                                               &#x27;activity &#x27;
-                                                              &#x27;type.&#x27;,
-                                               &#x27;format&#x27;: &#x27;uri&#x27;,
-                                               &#x27;type&#x27;: &#x27;string&#x27;},
-                    &#x27;usedEntityType&#x27;: {&#x27;description&#x27;: &#x27;A type of &#x27;
-                                                      &#x27;prov:Entity that &#x27;
-                                                      &#x27;activities of this &#x27;
-                                                      &#x27;type use &#x27;
-                                                      &#x27;(prov:used) — for &#x27;
-                                                      &#x27;example a type of &#x27;
-                                                      &#x27;input dataset.&#x27;,
-                                       &#x27;format&#x27;: &#x27;uri&#x27;,
-                                       &#x27;type&#x27;: &#x27;string&#x27;}},
-     &#x27;required&#x27;: [&#x27;usedEntityType&#x27;, &#x27;generatedEntityType&#x27;],
-     &#x27;type&#x27;: &#x27;object&#x27;,
+                                                              &#x27;type.&#x27;}},
      &#x27;unevaluatedProperties&#x27;: True,
-     &#x27;x-bblocks-metadata&#x27;: {&#x27;dateOfLastChange&#x27;: &#x27;2026-08-28&#x27;,
-                            &#x27;itemIdentifier&#x27;: &#x27;geonovum-labs.dtaas.ogcapi.processes.ldv.opentelemetry-mapping-rml&#x27;,
+     &#x27;x-bblocks-metadata&#x27;: {&#x27;itemIdentifier&#x27;: &#x27;geonovum-labs.dtaas.ogcapi.processes.ldv.opentelemetry-mapping-rml&#x27;,
                             &#x27;register&#x27;: &#x27;https://geonovum-labs.github.io/ospd-dtaas-register/build/register.json&#x27;,
-                            &#x27;version&#x27;: &#x27;0.1&#x27;}}
+                            &#x27;version&#x27;: &#x27;0.1&#x27;,
+                            &#x27;dateOfLastChange&#x27;: &#x27;2026-12-02&#x27;},
+     &#x27;$id&#x27;: &#x27;file:///github/workspace/build/annotated/dtaas/ogcapi/processes/ldv/opentelemetry-mapping-rml/schema.yaml&#x27;}
 
 On instance:
     {&#x27;resourceSpans&#x27;: [{&#x27;resource&#x27;: {&#x27;attributes&#x27;: [{&#x27;key&#x27;: &#x27;service.name&#x27;,
                                                      &#x27;value&#x27;: {&#x27;stringValue&#x27;: &#x27;http://localhost:5000/processes/localoutlier_simple&#x27;}}]},
                         &#x27;scopeSpans&#x27;: [{&#x27;scope&#x27;: {&#x27;name&#x27;: &#x27;localoutlier_simple.tracer&#x27;},
-                                        &#x27;spans&#x27;: [{&#x27;attributes&#x27;: [{&#x27;key&#x27;: &#x27;dpl.objects.processing_activity_id&#x27;,
+                                        &#x27;spans&#x27;: [{&#x27;traceId&#x27;: &#x27;14e2af11847bde8d76f65f7c6e8d86e0&#x27;,
+                                                   &#x27;spanId&#x27;: &#x27;f2773d02c278c008&#x27;,
+                                                   &#x27;parentSpanId&#x27;: &#x27;&#x27;,
+                                                   &#x27;flags&#x27;: 256,
+                                                   &#x27;name&#x27;: &#x27;LocalOutlierFactor&#x27;,
+                                                   &#x27;kind&#x27;: 1,
+                                                   &#x27;startTimeUnixNano&#x27;: &#x27;1787910165430949248&#x27;,
+                                                   &#x27;endTimeUnixNano&#x27;: &#x27;1787910165607410083&#x27;,
+                                                   &#x27;attributes&#x27;: [{&#x27;key&#x27;: &#x27;dpl.objects.processing_activity_id&#x27;,
                                                                    &#x27;value&#x27;: {&#x27;stringValue&#x27;: &#x27;https://algoritmes.overheid.nl/nl/algoritme/maaidata-provincie-noordholland/68294175&#x27;}},
                                                                   {&#x27;key&#x27;: &#x27;dpl.objects.dataproduct_id&#x27;,
                                                                    &#x27;value&#x27;: {&#x27;stringValue&#x27;: &#x27;http://localhost:5000/collections/catalog/items/pygeoapi.process.localoutlier.LOFProcessor&#x27;}},
@@ -2071,15 +2149,7 @@ On instance:
                                                                                                        {&#x27;intValue&#x27;: &#x27;990&#x27;}]}}},
                                                                   {&#x27;key&#x27;: &#x27;dpl.objects.dataset_id&#x27;,
                                                                    &#x27;value&#x27;: {&#x27;stringValue&#x27;: &#x27;http://localhost:5000/collections/knmi_meetstations/queryables?f=json&#x27;}}],
-                                                   &#x27;endTimeUnixNano&#x27;: &#x27;1787910165607410083&#x27;,
-                                                   &#x27;flags&#x27;: 256,
-                                                   &#x27;kind&#x27;: 1,
-                                                   &#x27;name&#x27;: &#x27;LocalOutlierFactor&#x27;,
-                                                   &#x27;parentSpanId&#x27;: &#x27;&#x27;,
-                                                   &#x27;spanId&#x27;: &#x27;f2773d02c278c008&#x27;,
-                                                   &#x27;startTimeUnixNano&#x27;: &#x27;1787910165430949248&#x27;,
-                                                   &#x27;status&#x27;: {&#x27;code&#x27;: 1},
-                                                   &#x27;traceId&#x27;: &#x27;14e2af11847bde8d76f65f7c6e8d86e0&#x27;}]}]}]}</div>
+                                                   &#x27;status&#x27;: {&#x27;code&#x27;: 1}}]}]}]}</div>
                                                     </div>
                                                 </div>
                                             </div>

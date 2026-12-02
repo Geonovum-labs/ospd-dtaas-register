@@ -416,7 +416,7 @@ x-bblocks-metadata:
   itemIdentifier: geonovum-labs.dtaas.opentelemetry.trace
   register: https://geonovum-labs.github.io/ospd-dtaas-register/build/register.json
   version: '0.1'
-  dateOfLastChange: '2026-08-26'
+  dateOfLastChange: '2026-08-28'
 
 ```
 

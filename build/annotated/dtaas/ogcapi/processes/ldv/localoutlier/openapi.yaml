@@ -64,6 +64,11 @@ paths:
                           x-bblocks-extension-source: ogc.api.processes.v1.schemas.outputDescription
                           x-bblocks-extension-target: geonovum-labs.dtaas.ogcapi.processes.ldv.schemas.outputDescriptions
           description: A process description.
+          x-bblocks-metadata:
+            itemIdentifier: ogc.api.processes.v1.responses.ProcessDescription
+            register: https://ogcincubator.github.io/bblocks-ogcapi-processes/build/register.json
+            version: '0.1'
+            dateOfLastChange: '2025-10-22'
         404:
           $ref: https://ogcincubator.github.io/bblocks-ogcapi-processes/build/annotated/api/processes/v1/responses/NotFound/schema.yaml
   /jobs:

@@ -12,35 +12,35 @@
   "version": "0.1",
   "dependsOn": [
     "geonovum-labs.dtaas.ogcapi.processes.ldv.localoutlier",
-    "ogc.register.st-ml-activity-types"
+    "ogc.register.profiles.st-ml-activity-types"
   ],
   "isProfileOf": [
-    "ogc.register.st-ml-activity-types"
+    "ogc.register.profiles.st-ml-activity-types"
   ],
   "shaclShapes": {
-    "ogc.register.st-ml-activity-types": [
-      "https://ogcincubator.github.io/activity-type-register/_sources/st-ml-activity-types/shapes.shacl"
+    "ogc.register.profiles.st-ml-activity-types": [
+      "https://ogcincubator.github.io/activity-type-register/_sources/profiles/st-ml-activity-types/shapes.shacl"
     ],
     "ogc.contrib.stac.extensions.mlm-ontology": [
       "https://ogcincubator.github.io/bblocks-stac/_sources/extensions/mlm-ontology/shapes.shacl"
     ],
-    "ogc.register.geoprocessing-activity-types": [
-      "https://ogcincubator.github.io/activity-type-register/_sources/geoprocessing-activity-types/shapes.shacl"
+    "ogc.register.profiles.geoprocessing-activity-types": [
+      "https://ogcincubator.github.io/activity-type-register/_sources/profiles/geoprocessing-activity-types/shapes.shacl"
     ],
-    "ogc.register.activity-types": [
-      "https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl"
+    "ogc.register.profiles.activity-types": [
+      "https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl"
     ],
     "ogc.model.cross-domain.prov": [
       "https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl"
     ],
     "ogc.rim.core-ontology": [
-      "https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
+      "https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
     ]
   },
   "license": {
     "url": "https://geonovum-labs.github.io/ospd-dtaas-register/LICENSE"
   },
-  "dateOfLastChange": "2026-11-05",
+  "dateOfLastChange": "2026-12-02",
   "sourceFiles": "https://geonovum-labs.github.io/ospd-dtaas-register/_sources/ogcapi/processes/ldv/localoutlier-ipt/",
   "validationPassed": true,
   "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/ldv/localoutlier-ipt/",

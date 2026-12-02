@@ -1,5 +1,5 @@
 Validation report for geonovum-labs.dtaas.ogcapi.processes.ldv.schemas.localoutlier.processDescription - Localoutlier process description
-Generated 2026-11-05T15:21:20.086817+00:00
+Generated 2026-12-02T08:36:57.871931+00:00
 === Files ===
 Using examples/localoutlier.json from examples
 JSON-LD context is present - uplifting

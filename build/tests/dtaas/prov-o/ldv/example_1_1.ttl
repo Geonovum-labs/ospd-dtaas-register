@@ -246,4 +246,3 @@
     rdfs:comment "Trace" .
 
 <https://algoritmes.overheid.nl/nl/algoritme/maaidata-provincie-noordholland/68294175> rdfs:label <https://algoritmes.overheid.nl/nl/algoritme/maaidata-provincie-noordholland/68294175> .
-

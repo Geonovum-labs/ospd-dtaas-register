@@ -38,7 +38,7 @@ x-bblocks-metadata:
   itemIdentifier: geonovum-labs.dtaas.ogcapi.processes.ldv.schemas.localoutlier.outputSchema
   register: https://geonovum-labs.github.io/ospd-dtaas-register/build/register.json
   version: '1.0'
-  dateOfLastChange: '2026-11-05'
+  dateOfLastChange: '2026-10-30'
 
 ```
 

@@ -1,7 +1,7 @@
 Validation report for geonovum-labs.dtaas.prov-o.ldv - LDV target schema
-Generated 2026-11-05T15:21:14.095432+00:00
+Generated 2026-12-02T08:36:55.108550+00:00
 === Files ===
 Using examples/ldv.ttl from examples
-Output Turtle example_1_1.ttl created
+Output Turtle example_1_1.ttl kept as provided
 === End Files ===
 

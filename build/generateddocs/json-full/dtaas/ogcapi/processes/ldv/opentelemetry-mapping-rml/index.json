@@ -19,7 +19,7 @@
   ],
   "dependsOn": [
     "geonovum-labs.dtaas.ogcapi.processes.ldv.localoutlier-ipt",
-    "ogc.register.schemas.st-ml-activity-types-schema"
+    "ogc.register.profiles.schemas.st-ml-activity-types-schema"
   ],
   "description": "# Mapping from OpenTelemetry (LDV profile) to PROV-O (RML based)\n\nThis building block performs the transform from Opentelemetry to PROV-O using a (experimental) RML Transformer.\n\n",
   "resources": [
@@ -31,29 +31,29 @@
     }
   ],
   "shaclShapes": {
-    "ogc.register.st-ml-activity-types": [
-      "https://ogcincubator.github.io/activity-type-register/_sources/st-ml-activity-types/shapes.shacl"
+    "ogc.register.profiles.st-ml-activity-types": [
+      "https://ogcincubator.github.io/activity-type-register/_sources/profiles/st-ml-activity-types/shapes.shacl"
     ],
     "ogc.contrib.stac.extensions.mlm-ontology": [
       "https://ogcincubator.github.io/bblocks-stac/_sources/extensions/mlm-ontology/shapes.shacl"
     ],
-    "ogc.register.geoprocessing-activity-types": [
-      "https://ogcincubator.github.io/activity-type-register/_sources/geoprocessing-activity-types/shapes.shacl"
+    "ogc.register.profiles.geoprocessing-activity-types": [
+      "https://ogcincubator.github.io/activity-type-register/_sources/profiles/geoprocessing-activity-types/shapes.shacl"
     ],
-    "ogc.register.activity-types": [
-      "https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl"
+    "ogc.register.profiles.activity-types": [
+      "https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl"
     ],
     "ogc.model.cross-domain.prov": [
       "https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl"
     ],
     "ogc.rim.core-ontology": [
-      "https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
+      "https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
     ]
   },
   "license": {
     "url": "https://geonovum-labs.github.io/ospd-dtaas-register/LICENSE"
   },
-  "dateOfLastChange": "2026-11-05",
+  "dateOfLastChange": "2026-12-02",
   "schema": {
     "application/yaml": "https://geonovum-labs.github.io/ospd-dtaas-register/build/annotated/dtaas/ogcapi/processes/ldv/opentelemetry-mapping-rml/schema.yaml",
     "application/json": "https://geonovum-labs.github.io/ospd-dtaas-register/build/annotated/dtaas/ogcapi/processes/ldv/opentelemetry-mapping-rml/schema.json"
@@ -112,7 +112,7 @@
       ]
     }
   ],
-  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ntype: object\nrequired:\n- usedEntityType\n- generatedEntityType\nproperties:\n  usedEntityType:\n    type: string\n    format: uri\n    description: \"A type of prov:Entity that activities of this type use (prov:used)\n      \\u2014 for example a type of input dataset.\"\n  generatedEntityType:\n    type: string\n    format: uri\n    description: \"A type of prov:Entity that activities of this type generate (prov:generated)\n      \\u2014 for example a type of output product.\"\n  associatedAgentType:\n    type: string\n    format: uri\n    description: A type of prov:Agent (for example prov:Person, prov:SoftwareAgent,\n      or a narrower role-bearing type) that activities of this type are associated\n      with (prov:wasAssociatedWith).\n  informedByActivityType:\n    type: string\n    format: uri\n    description: \"A type of acttype:ActivityType whose instances typically inform\n      activities of this type (prov:wasInformedBy) \\u2014 for example an upstream\n      preparation activity type.\"\nunevaluatedProperties: true\nx-bblocks-metadata:\n  itemIdentifier: geonovum-labs.dtaas.ogcapi.processes.ldv.opentelemetry-mapping-rml\n  register: https://geonovum-labs.github.io/ospd-dtaas-register/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-08-28'\n",
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ntype: object\nrequired:\n- usedEntityType\n- generatedEntityType\nproperties:\n  usedEntityType:\n    type: string\n    format: uri\n    description: \"A type of prov:Entity that activities of this type use (prov:used)\n      \\u2014 for example a type of input dataset.\"\n  generatedEntityType:\n    type: string\n    format: uri\n    description: \"A type of prov:Entity that activities of this type generate (prov:generated)\n      \\u2014 for example a type of output product.\"\n  associatedAgentType:\n    type: string\n    format: uri\n    description: A type of prov:Agent (for example prov:Person, prov:SoftwareAgent,\n      or a narrower role-bearing type) that activities of this type are associated\n      with (prov:wasAssociatedWith).\n  informedByActivityType:\n    type: string\n    format: uri\n    description: \"A type of acttype:ActivityType whose instances typically inform\n      activities of this type (prov:wasInformedBy) \\u2014 for example an upstream\n      preparation activity type.\"\nunevaluatedProperties: true\nx-bblocks-metadata:\n  itemIdentifier: geonovum-labs.dtaas.ogcapi.processes.ldv.opentelemetry-mapping-rml\n  register: https://geonovum-labs.github.io/ospd-dtaas-register/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-12-02'\n",
   "gitRepository": "https://github.com/Geonovum-labs/ospd-dtaas-register",
   "gitPath": "_sources/ogcapi/processes/ldv/opentelemetry-mapping-rml"
 }

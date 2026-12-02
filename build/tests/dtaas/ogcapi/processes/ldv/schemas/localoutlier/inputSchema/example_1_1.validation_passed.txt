@@ -1,5 +1,5 @@
 Validation report for geonovum-labs.dtaas.ogcapi.processes.ldv.schemas.localoutlier.inputSchema - Localoutlier process input schema
-Generated 2026-11-05T15:21:14.068492+00:00
+Generated 2026-12-02T08:36:55.081336+00:00
 === Files ===
 Using examples/localoutlier.json from examples
 JSON-LD context is present - uplifting

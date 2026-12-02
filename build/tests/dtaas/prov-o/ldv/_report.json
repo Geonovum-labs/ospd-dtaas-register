@@ -2,7 +2,7 @@
   "title": "Validation report for geonovum-labs.dtaas.prov-o.ldv - LDV target schema",
   "bblockName": "LDV target schema",
   "bblockId": "geonovum-labs.dtaas.prov-o.ldv",
-  "generated": "2026-11-05T15:21:14.095486+00:00",
+  "generated": "2026-12-02T08:36:55.108588+00:00",
   "result": true,
   "items": [
     {
@@ -16,6 +16,7 @@
         "language": "text/turtle"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -31,7 +32,7 @@
               "filename": "example_1_1.ttl",
               "size": 163,
               "isError": false,
-              "message": "Output Turtle example_1_1.ttl created"
+              "message": "Output Turtle example_1_1.ttl kept as provided"
             }
           ]
         }
@@ -39,6 +40,7 @@
     }
   ],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
     "total": 1,
     "passed": 1,

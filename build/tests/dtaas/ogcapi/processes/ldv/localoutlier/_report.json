@@ -2,7 +2,7 @@
   "title": "Validation report for geonovum-labs.dtaas.ogcapi.processes.ldv.localoutlier - Demo OGC API processes instance - LOF",
   "bblockName": "Demo OGC API processes instance - LOF",
   "bblockId": "geonovum-labs.dtaas.ogcapi.processes.ldv.localoutlier",
-  "generated": "2026-11-05T15:21:22.701492+00:00",
+  "generated": "2026-12-02T08:36:58.976661+00:00",
   "result": true,
   "items": [
     {
@@ -16,6 +16,7 @@
         "language": "application/json"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -40,6 +41,7 @@
         "language": "application/json"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -64,6 +66,7 @@
         "language": "application/json"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -79,6 +82,7 @@
     }
   ],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
     "total": 3,
     "passed": 3,

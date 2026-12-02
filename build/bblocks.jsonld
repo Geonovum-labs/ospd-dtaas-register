@@ -168,10 +168,6 @@
         "@id": "prof:hasResource",
         "@type": "@id"
       },
-      "rdfData": {
-        "@id": "prof:hasResource",
-        "@type": "@id"
-      },
       "links": {
         "@id": "prof:hasResource",
         "@context": "https://opengeospatial.github.io/bblocks/annotated-schemas/ogc-utils/json-link/context.jsonld"
@@ -200,6 +196,9 @@
           "validation": "role:validation",
           "vocabulary": "role:vocabulary",
           "data": "role:data",
+          "requirements": "role:requirements",
+          "terms": "role:terms",
+          "references": "role:references",
           "ref": {
             "@id": "prof:hasArtifact",
             "@type": "@id"
@@ -217,12 +216,12 @@
   "name": "Building Blocks - OSPD / DTaaS block collection",
   "abstract": "OSPD / DTaaS block collection\n",
   "description": "register for various examples of building blocks.\n",
-  "modified": "2026-11-05T15:21:05.133320",
+  "modified": "2026-12-02T08:36:46.473379",
   "tooling": {
     "bblocks-postprocess": {
-      "commitId": "\"c1af50a182c92d7ab055f34158d5605167dfe786",
-      "shortCommitId": "\"c1af50",
-      "date": "2026-11-04T12:47:53+00:00\""
+      "commitId": "ceb794716ef4de54139f1423f7f2b4573acad6e1",
+      "shortCommitId": "ceb7947",
+      "date": "2026-11-30T17:01:39+00:00"
     }
   },
   "gitRepository": "https://github.com/Geonovum-labs/ospd-dtaas-register",
@@ -305,7 +304,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-05",
+      "dateOfLastChange": "2026-10-30",
       "maturity": "development",
       "tags": [
         "examples",
@@ -343,13 +342,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/ldv/schemas/localoutlier/inputSchema/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/localoutlier/inputSchema/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/ldv/schemas/localoutlier/inputSchema/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/localoutlier/inputSchema/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -366,7 +365,6 @@
       "skos:prefLabel": "Localoutlier process input schema",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -383,7 +381,7 @@
       "itemClass": "schema",
       "register": "ogc-building-block-examples",
       "version": "1.0",
-      "dateOfLastChange": "2026-11-05",
+      "dateOfLastChange": "2026-10-30",
       "maturity": "development",
       "tags": [
         "examples",
@@ -414,13 +412,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/ldv/schemas/localoutlier/outputSchema/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/localoutlier/outputSchema/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/ldv/schemas/localoutlier/outputSchema/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/localoutlier/outputSchema/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -438,7 +436,6 @@
       "ldContext": null,
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -466,7 +463,7 @@
       "license": {
         "url": "https://geonovum-labs.github.io/ospd-dtaas-register/LICENSE"
       },
-      "dateOfLastChange": "2026-11-05",
+      "dateOfLastChange": "2026-08-28",
       "schema": [
         {
           "prof:hasArtifact": "https://geonovum-labs.github.io/ospd-dtaas-register/build/annotated/dtaas/opentelemetry/trace/schema.yaml",
@@ -487,13 +484,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/opentelemetry/trace/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/opentelemetry/trace/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/opentelemetry/trace/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/opentelemetry/trace/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -511,7 +508,6 @@
       "ldContext": null,
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -551,13 +547,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/prov-o/ldv/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/prov-o/ldv/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/prov-o/ldv/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/prov-o/ldv/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -576,7 +572,6 @@
       "schema": null,
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "dependsOn": null,
       "isProfileOf": null,
       "isDescribedBy": null,
@@ -662,13 +657,13 @@
         }
       ],
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/prov-o/ldv-rml-mapper/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/prov-o/ldv-rml-mapper/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/prov-o/ldv-rml-mapper/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -687,7 +682,6 @@
       "schema": null,
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -704,7 +698,7 @@
       "itemClass": "schema",
       "register": "ospd-dtaas-register",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-05",
+      "dateOfLastChange": "2026-12-02",
       "maturity": "development",
       "tags": [
         "examples",
@@ -713,14 +707,14 @@
         "convert format"
       ],
       "dependsOn": [
-        "bblocks://ogc.register.activity-types"
+        "bblocks://ogc.register.profiles.activity-types"
       ],
       "shaclShapes": [
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
@@ -736,7 +730,7 @@
         },
         {
           "prof:hasArtifact": [
-            "https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
+            "https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
           ],
           "rdfs:seeAlso": "bblocks://ogc.rim.core-ontology",
           "prof:hasRole": "role:validation",
@@ -774,13 +768,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/3dgi/convert_format/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/3dgi/convert_format/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/3dgi/convert_format/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/3dgi/convert_format/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -797,7 +791,6 @@
       "skos:prefLabel": "Convert Format process",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -814,7 +807,7 @@
       "itemClass": "schema",
       "register": "ospd-dtaas-register",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-05",
+      "dateOfLastChange": "2026-12-02",
       "maturity": "development",
       "tags": [
         "examples",
@@ -823,14 +816,14 @@
         "reconstruct buildings"
       ],
       "dependsOn": [
-        "bblocks://ogc.register.activity-types"
+        "bblocks://ogc.register.profiles.activity-types"
       ],
       "shaclShapes": [
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
@@ -846,7 +839,7 @@
         },
         {
           "prof:hasArtifact": [
-            "https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
+            "https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
           ],
           "rdfs:seeAlso": "bblocks://ogc.rim.core-ontology",
           "prof:hasRole": "role:validation",
@@ -884,13 +877,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/3dgi/reconstruct_buildings/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/3dgi/reconstruct_buildings/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/3dgi/reconstruct_buildings/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/3dgi/reconstruct_buildings/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -907,7 +900,6 @@
       "skos:prefLabel": "Reconstruct Buildings process",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -924,7 +916,7 @@
       "itemClass": "schema",
       "register": "ospd-dtaas-register",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-05",
+      "dateOfLastChange": "2026-12-02",
       "maturity": "development",
       "tags": [
         "examples",
@@ -933,14 +925,14 @@
         "point cloud"
       ],
       "dependsOn": [
-        "bblocks://ogc.register.activity-types"
+        "bblocks://ogc.register.profiles.activity-types"
       ],
       "shaclShapes": [
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
@@ -956,7 +948,7 @@
         },
         {
           "prof:hasArtifact": [
-            "https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
+            "https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
           ],
           "rdfs:seeAlso": "bblocks://ogc.rim.core-ontology",
           "prof:hasRole": "role:validation",
@@ -994,13 +986,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/3dgi/validate_point_cloud/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/3dgi/validate_point_cloud/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/3dgi/validate_point_cloud/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/3dgi/validate_point_cloud/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -1017,7 +1009,6 @@
       "skos:prefLabel": "Validate Point Cloud process",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -1074,13 +1065,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/ldv/schemas/localoutlier/inputDescription/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/localoutlier/inputDescription/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/ldv/schemas/localoutlier/inputDescription/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/localoutlier/inputDescription/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -1097,7 +1088,6 @@
       "skos:prefLabel": "Localoutlier process input description",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -1154,13 +1144,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/ldv/schemas/localoutlier/outputDescription/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/localoutlier/outputDescription/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/ldv/schemas/localoutlier/outputDescription/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/localoutlier/outputDescription/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -1177,7 +1167,6 @@
       "skos:prefLabel": "Localoutlier process output description",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -1233,13 +1222,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/ldv/schemas/inputDescriptions/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/inputDescriptions/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/ldv/schemas/inputDescriptions/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/inputDescriptions/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -1256,7 +1245,6 @@
       "skos:prefLabel": "Example OGC API Processes instance input descriptions",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -1315,13 +1303,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/ldv/schemas/localoutlier/processDescription/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/localoutlier/processDescription/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/ldv/schemas/localoutlier/processDescription/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/localoutlier/processDescription/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -1338,7 +1326,6 @@
       "skos:prefLabel": "Localoutlier process description",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -1394,13 +1381,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/ldv/schemas/outputDescriptions/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/outputDescriptions/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/ldv/schemas/outputDescriptions/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/schemas/outputDescriptions/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -1417,7 +1404,6 @@
       "skos:prefLabel": "Example OGC API Processes instance output descriptions",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -1434,7 +1420,7 @@
       "dateTimeAddition": "2026-10-30T00:00:00Z",
       "register": "ospd-dtaas-register",
       "version": "0.1",
-      "dateOfLastChange": "2026-11-05",
+      "dateOfLastChange": "2026-12-02",
       "maturity": "development",
       "tags": [
         "examples",
@@ -1444,23 +1430,23 @@
         "varidian"
       ],
       "dependsOn": [
-        "bblocks://ogc.register.schemas.geoprocessing-activity-types-schema"
+        "bblocks://ogc.register.profiles.schemas.geoprocessing-activity-types-schema"
       ],
       "shaclShapes": [
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/geoprocessing-activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/geoprocessing-activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.geoprocessing-activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.geoprocessing-activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
         },
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
@@ -1476,7 +1462,7 @@
         },
         {
           "prof:hasArtifact": [
-            "https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
+            "https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
           ],
           "rdfs:seeAlso": "bblocks://ogc.rim.core-ontology",
           "prof:hasRole": "role:validation",
@@ -1513,13 +1499,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/varidian/subsidence-analysis/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/varidian/subsidence-analysis/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/varidian/subsidence-analysis/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/varidian/subsidence-analysis/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -1536,7 +1522,6 @@
       "skos:prefLabel": "Subsidence Analysis",
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {
@@ -1614,13 +1599,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/ldv/localoutlier/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/localoutlier/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/ldv/localoutlier/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/localoutlier/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -1638,7 +1623,6 @@
       "ldContext": null,
       "schema": null,
       "ontology": null,
-      "rdfData": [],
       "isDescribedBy": null,
       "skos:topConceptOf": {
         "@id": "https://geonovum-labs.github.io/ospd-dtaas-register/"
@@ -1656,17 +1640,17 @@
       "version": "0.1",
       "dependsOn": [
         "bblocks://geonovum-labs.dtaas.ogcapi.processes.ldv.localoutlier",
-        "bblocks://ogc.register.st-ml-activity-types"
+        "bblocks://ogc.register.profiles.st-ml-activity-types"
       ],
       "isProfileOf": [
-        "bblocks://ogc.register.st-ml-activity-types"
+        "bblocks://ogc.register.profiles.st-ml-activity-types"
       ],
       "shaclShapes": [
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/st-ml-activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/st-ml-activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.st-ml-activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.st-ml-activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
@@ -1682,18 +1666,18 @@
         },
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/geoprocessing-activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/geoprocessing-activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.geoprocessing-activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.geoprocessing-activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
         },
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
@@ -1709,7 +1693,7 @@
         },
         {
           "prof:hasArtifact": [
-            "https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
+            "https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
           ],
           "rdfs:seeAlso": "bblocks://ogc.rim.core-ontology",
           "prof:hasRole": "role:validation",
@@ -1720,18 +1704,18 @@
       "license": {
         "url": "https://geonovum-labs.github.io/ospd-dtaas-register/LICENSE"
       },
-      "dateOfLastChange": "2026-11-05",
+      "dateOfLastChange": "2026-12-02",
       "sourceFiles": "https://geonovum-labs.github.io/ospd-dtaas-register/_sources/ogcapi/processes/ldv/localoutlier-ipt/",
       "validationPassed": true,
       "testOutputs": "https://github.com/Geonovum-labs/ospd-dtaas-register/blob/main/build/tests/dtaas/ogcapi/processes/ldv/localoutlier-ipt/",
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/localoutlier-ipt/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/ldv/localoutlier-ipt/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/localoutlier-ipt/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -1750,7 +1734,6 @@
       "schema": null,
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isDescribedBy": null,
       "skos:topConceptOf": {
         "@id": "https://geonovum-labs.github.io/ospd-dtaas-register/"
@@ -1775,7 +1758,7 @@
       ],
       "dependsOn": [
         "bblocks://geonovum-labs.dtaas.ogcapi.processes.ldv.localoutlier-ipt",
-        "bblocks://ogc.register.schemas.st-ml-activity-types-schema"
+        "bblocks://ogc.register.profiles.schemas.st-ml-activity-types-schema"
       ],
       "description": "The transform uses the RML transformer plugin to convert OTLP resourceSpans into PROV-O RDF. Span and trace records become PROV activities and array-valued data object identifiers become qualified usage references.",
       "resources": [
@@ -1789,9 +1772,9 @@
       "shaclShapes": [
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/st-ml-activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/st-ml-activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.st-ml-activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.st-ml-activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
@@ -1807,18 +1790,18 @@
         },
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/geoprocessing-activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/geoprocessing-activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.geoprocessing-activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.geoprocessing-activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
         },
         {
           "prof:hasArtifact": [
-            "https://ogcincubator.github.io/activity-type-register/_sources/activity-types/shapes.shacl"
+            "https://ogcincubator.github.io/activity-type-register/_sources/profiles/activity-types/shapes.shacl"
           ],
-          "rdfs:seeAlso": "bblocks://ogc.register.activity-types",
+          "rdfs:seeAlso": "bblocks://ogc.register.profiles.activity-types",
           "prof:hasRole": "role:validation",
           "dct:format": "text/turtle",
           "dct:conformsTo": "shacl:"
@@ -1834,7 +1817,7 @@
         },
         {
           "prof:hasArtifact": [
-            "https://geonovum-labs.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
+            "https://ogcincubator.github.io/registered-item-model/_sources/core-ontology/shapes.shacl"
           ],
           "rdfs:seeAlso": "bblocks://ogc.rim.core-ontology",
           "prof:hasRole": "role:validation",
@@ -1845,7 +1828,7 @@
       "license": {
         "url": "https://geonovum-labs.github.io/ospd-dtaas-register/LICENSE"
       },
-      "dateOfLastChange": "2026-11-05",
+      "dateOfLastChange": "2026-12-02",
       "schema": [
         {
           "prof:hasArtifact": "https://geonovum-labs.github.io/ospd-dtaas-register/build/annotated/dtaas/ogcapi/processes/ldv/opentelemetry-mapping-rml/schema.yaml",
@@ -1893,13 +1876,13 @@
         }
       ],
       "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/opentelemetry-mapping-rml/index.md"
-        },
         "json-full": {
           "mediatype": "application/json",
           "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/json-full/dtaas/ogcapi/processes/ldv/opentelemetry-mapping-rml/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://geonovum-labs.github.io/ospd-dtaas-register/build/generateddocs/markdown/dtaas/ogcapi/processes/ldv/opentelemetry-mapping-rml/index.md"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -1917,7 +1900,6 @@
       "ldContext": null,
       "openAPIDocument": null,
       "ontology": null,
-      "rdfData": [],
       "isProfileOf": null,
       "isDescribedBy": null,
       "skos:topConceptOf": {

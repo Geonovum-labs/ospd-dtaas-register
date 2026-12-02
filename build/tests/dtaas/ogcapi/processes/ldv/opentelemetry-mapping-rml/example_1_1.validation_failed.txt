@@ -1,5 +1,5 @@
 Validation report for geonovum-labs.dtaas.ogcapi.processes.ldv.opentelemetry-mapping-rml - OpenTelemetry to PROV-O mapping (RML plugin)
-Generated 2026-11-05T15:21:23.550410+00:00
+Generated 2026-12-02T08:36:59.084133+00:00
 === Files ===
 Using ../localoutlier-ipt/examples/localoutlier-trace.json from examples
 === End Files ===
@@ -11,7 +11,33 @@ ValidationError: 'usedEntityType' is a required property
 
 Failed validating 'required' in schema:
     {'$schema': 'https://json-schema.org/draft/2020-12/schema',
-     'properties': {'associatedAgentType': {'description': 'A type of '
+     'type': 'object',
+     'required': ['usedEntityType', 'generatedEntityType'],
+     'properties': {'usedEntityType': {'type': 'string',
+                                       'format': 'uri',
+                                       'description': 'A type of '
+                                                      'prov:Entity that '
+                                                      'activities of this '
+                                                      'type use '
+                                                      '(prov:used) — for '
+                                                      'example a type of '
+                                                      'input dataset.'},
+                    'generatedEntityType': {'type': 'string',
+                                            'format': 'uri',
+                                            'description': 'A type of '
+                                                           'prov:Entity '
+                                                           'that '
+                                                           'activities of '
+                                                           'this type '
+                                                           'generate '
+                                                           '(prov:generated) '
+                                                           '— for example '
+                                                           'a type of '
+                                                           'output '
+                                                           'product.'},
+                    'associatedAgentType': {'type': 'string',
+                                            'format': 'uri',
+                                            'description': 'A type of '
                                                            'prov:Agent '
                                                            '(for example '
                                                            'prov:Person, '
@@ -23,23 +49,10 @@ Failed validating 'required' in schema:
                                                            'this type are '
                                                            'associated '
                                                            'with '
-                                                           '(prov:wasAssociatedWith).',
-                                            'format': 'uri',
-                                            'type': 'string'},
-                    'generatedEntityType': {'description': 'A type of '
-                                                           'prov:Entity '
-                                                           'that '
-                                                           'activities of '
-                                                           'this type '
-                                                           'generate '
-                                                           '(prov:generated) '
-                                                           '— for example '
-                                                           'a type of '
-                                                           'output '
-                                                           'product.',
-                                            'format': 'uri',
-                                            'type': 'string'},
-                    'informedByActivityType': {'description': 'A type of '
+                                                           '(prov:wasAssociatedWith).'},
+                    'informedByActivityType': {'type': 'string',
+                                               'format': 'uri',
+                                               'description': 'A type of '
                                                               'acttype:ActivityType '
                                                               'whose '
                                                               'instances '
@@ -54,31 +67,27 @@ Failed validating 'required' in schema:
                                                               'upstream '
                                                               'preparation '
                                                               'activity '
-                                                              'type.',
-                                               'format': 'uri',
-                                               'type': 'string'},
-                    'usedEntityType': {'description': 'A type of '
-                                                      'prov:Entity that '
-                                                      'activities of this '
-                                                      'type use '
-                                                      '(prov:used) — for '
-                                                      'example a type of '
-                                                      'input dataset.',
-                                       'format': 'uri',
-                                       'type': 'string'}},
-     'required': ['usedEntityType', 'generatedEntityType'],
-     'type': 'object',
+                                                              'type.'}},
      'unevaluatedProperties': True,
-     'x-bblocks-metadata': {'dateOfLastChange': '2026-08-28',
-                            'itemIdentifier': 'geonovum-labs.dtaas.ogcapi.processes.ldv.opentelemetry-mapping-rml',
+     'x-bblocks-metadata': {'itemIdentifier': 'geonovum-labs.dtaas.ogcapi.processes.ldv.opentelemetry-mapping-rml',
                             'register': 'https://geonovum-labs.github.io/ospd-dtaas-register/build/register.json',
-                            'version': '0.1'}}
+                            'version': '0.1',
+                            'dateOfLastChange': '2026-12-02'},
+     '$id': 'file:///github/workspace/build/annotated/dtaas/ogcapi/processes/ldv/opentelemetry-mapping-rml/schema.yaml'}
 
 On instance:
     {'resourceSpans': [{'resource': {'attributes': [{'key': 'service.name',
                                                      'value': {'stringValue': 'http://localhost:5000/processes/localoutlier_simple'}}]},
                         'scopeSpans': [{'scope': {'name': 'localoutlier_simple.tracer'},
-                                        'spans': [{'attributes': [{'key': 'dpl.objects.processing_activity_id',
+                                        'spans': [{'traceId': '14e2af11847bde8d76f65f7c6e8d86e0',
+                                                   'spanId': 'f2773d02c278c008',
+                                                   'parentSpanId': '',
+                                                   'flags': 256,
+                                                   'name': 'LocalOutlierFactor',
+                                                   'kind': 1,
+                                                   'startTimeUnixNano': '1787910165430949248',
+                                                   'endTimeUnixNano': '1787910165607410083',
+                                                   'attributes': [{'key': 'dpl.objects.processing_activity_id',
                                                                    'value': {'stringValue': 'https://algoritmes.overheid.nl/nl/algoritme/maaidata-provincie-noordholland/68294175'}},
                                                                   {'key': 'dpl.objects.dataproduct_id',
                                                                    'value': {'stringValue': 'http://localhost:5000/collections/catalog/items/pygeoapi.process.localoutlier.LOFProcessor'}},
@@ -162,14 +171,6 @@ On instance:
                                                                                                        {'intValue': '990'}]}}},
                                                                   {'key': 'dpl.objects.dataset_id',
                                                                    'value': {'stringValue': 'http://localhost:5000/collections/knmi_meetstations/queryables?f=json'}}],
-                                                   'endTimeUnixNano': '1787910165607410083',
-                                                   'flags': 256,
-                                                   'kind': 1,
-                                                   'name': 'LocalOutlierFactor',
-                                                   'parentSpanId': '',
-                                                   'spanId': 'f2773d02c278c008',
-                                                   'startTimeUnixNano': '1787910165430949248',
-                                                   'status': {'code': 1},
-                                                   'traceId': '14e2af11847bde8d76f65f7c6e8d86e0'}]}]}]}
+                                                   'status': {'code': 1}}]}]}]}
 === End JSON Schema ===
 

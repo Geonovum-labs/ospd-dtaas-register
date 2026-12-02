@@ -99,7 +99,7 @@ x-bblocks-metadata:
   itemIdentifier: geonovum-labs.dtaas.ogcapi.processes.varidian.subsidence-analysis
   register: https://geonovum-labs.github.io/ospd-dtaas-register/build/register.json
   version: '0.1'
-  dateOfLastChange: '2026-11-05'
+  dateOfLastChange: '2026-12-02'
 
 ```
 
