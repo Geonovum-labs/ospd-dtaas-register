@@ -13,5 +13,5 @@
                 "ogc api",   
                 "ogc api processes",   
                 "point cloud" ],
-    "dependsOn": [ "bblocks://ogc.register.activity-types"]
+    "dependsOn": [ "bblocks://ogc.register.profiles.activity-types"]
 }

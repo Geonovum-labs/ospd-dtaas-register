@@ -15,6 +15,6 @@
                 "subsidence analysis",
                 "varidian" ],
     "dependsOn": [
-        "ogc.register.schemas.geoprocessing-activity-types-schema"
+        "ogc.register.profiles.schemas.geoprocessing-activity-types-schema"
   ]
 }
